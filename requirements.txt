@@ -1,0 +1,4 @@
+# Select Python 3.12 in Streamlit Community Cloud.
+pandas
+streamlit
+scikit-learn==1.10.0
